@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+#root{
+  margin: 0 auto;
+  max-width: 1440px;
+}
+.ula{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  height: 90px;
+  padding: 20px 50px;
+  justify-content: space-around;
+}
+.ula .aaa{
+  display: flex;
+  gap: 49px;
+}
+.btn1{
+    padding: 20px 25px;
+  background-color: transparent;
+  color: rgba(76, 175, 79, 1);
+border: none;
+  cursor: pointer;
+}
+.btn2{
+  padding: 15px 20px;
+  background-color: rgba(76, 175, 79, 1);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+

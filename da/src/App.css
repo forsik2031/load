@@ -1,0 +1,164 @@
+header a{
+  color: black;
+}
+.adad{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  height: 590px;
+  background: rgba(245, 247, 250, 1);
+
+}
+.adad div{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: start;
+  
+}
+.green{
+  color: rgba(76, 175, 79, 1);
+  font-weight: bold;
+}
+
+.text1{
+  font-size: 64px;
+  font-weight: bold;
+}
+.text2{
+  font-size: 16px;
+  color: gray;
+}
+.ba{
+  display: flex;
+}
+.adad button{
+  width: 120px;
+  height: 50px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(76, 175, 79, 1);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.client{
+  text-align: center;
+  margin-top: 50px;
+}
+.imgdiv{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 130px;
+  height: 100px;
+  margin-top: 30px;
+}
+.divibox{
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+}
+.divibox div{
+  width: 300px;
+  text-align: center;  
+}
+
+.help {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #F5F7FA;
+  margin-top: 50px;
+}
+
+.local {
+  margin-left: -150px;
+}
+
+.local h4 {
+  color: #4CAF4F;
+}
+
+.logos {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+  margin-left: 250px;
+}
+
+.logos2 {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+}
+
+.design {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  padding-left: 144px;
+  padding-right: 144px;
+  margin-top: 150px;
+}
+
+.design button {
+  width: 151;
+height: 52;
+opacity: 1;
+gap: 10px;
+padding-top: 14px;
+padding-right: 32px;
+padding-bottom: 14px;
+padding-left: 32px;
+border-radius: 4px;
+margin-top: 20px;
+background-color: #4CAF4F;
+border: none;
+color: white;
+}
+
+.tesla {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+opacity: 1;
+gap: 78px;
+padding-top: 32px;
+padding-right: 144px;
+padding-bottom: 32px;
+padding-left: 144px;
+background-color: #F5F7FA;
+margin-top: 50px;
+}
+
+h5 {
+  color: #4CAF4F;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+h6 {
+  color: #717171;
+  font-size: 22px;
+}
+
+ol {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-left: -200px;
+  margin-top: 30px;
+}
+
+ol p {
+  color: #4CAF4F;
+  font-size: 20px;
+}
